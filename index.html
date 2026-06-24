@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel='shortcut icon' href='logo.png' type='image/x-icon' />
+  
+  <script src='tailwindcss.min.js'></script>
+  <link rel='stylesheet' href='style.css' />
+
+  <title>Wide Boy Posters</title>
+</head>
+
+<body class="text-white">
+
+<!-- Backdrop -->
+<div id="backdrop" class="hidden fixed inset-0 bg-black/60 z-40"></div>
+
+<!-- Header -->
+<section class="sm:sticky top-0 z-50 bg-white">
+  <div class="bg-white max-w-7xl mx-auto px-0 py-0 flex flex-col items-center sm:flex-row sm:justify-between">
+    <img src="https://wideboyposters.olk1.com/logo-cropped.png" alt="logo" class="my-1 sm:ml-5">
+
+    <div class="flex gap-4 items-center mt-1 mb-4 sm:my-0 sm:mr-9">
+  
+      <a href="https://x.com/wideboyposters" class="text-white hover:text-gray-300" target="_blank">
+        <img src="icons/x.svg" alt="X" class="w-8 h-8">
+      </a>
+
+      <a href="mailto:wideboyposters@gmail.com" class="text-white hover:text-gray-300">
+        <img src="icons/email.svg" alt="Email" class="min-w-10 h-10">
+      </a>
+
+    </div>
+    <!--  -->
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="max-w-7xl mx-auto px-6 py-3 mb-80">
+
+  <div
+    id="productGrid"
+    class="grid sm:grid-cols-3 gap-3"
+  ></div>
+
+</section>
+
+<!-- Fullscreen Preview -->
+<div
+  id="previewModal"
+  class="hidden fixed inset-0 bg-black/95 z-[100] flex items-center justify-center"
+>
+
+  <button
+    id="closePreview"
+    class="absolute top-4 right-6 text-5xl"
+  >
+    ×
+  </button>
+
+  <img
+    id="previewImage"
+    class="max-w-[95vw] max-h-[95vh] object-contain"
+  />
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

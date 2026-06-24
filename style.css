@@ -1,0 +1,46 @@
+html.modal-open,
+body.modal-open {
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+}
+body {
+  overflow-x: hidden;
+  background: #0b0f1a;
+
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(100,100,100,1) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      200deg,
+      #111 0%,
+      #222 100%
+    );
+
+  background-size: 24px 24px, 100% 100%;
+}
+
+#previewImage {
+  will-change: transform;
+  transform: translate3d(0,0,0) scale(1);
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+}
+
+/* modal animation */
+#previewModal img {
+  transform: scale(0.96);
+  transition: transform 0.2s ease;
+}
+
+#previewModal.show img {
+  transform: scale(1);
+}
+
+.modal-open {
+    overflow: hidden;
+    touch-action: none;
+}
